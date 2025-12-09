@@ -1,0 +1,13 @@
+designpattern\adapters\LegacyPaymentAdapter.class
+designpattern\model\PaymentRequest.class
+designpattern\AppAdapterDemo.class
+designpattern\adapters\LegacyPaymentProcessor.class
+designpattern\service\PaymentService.class
+gohorse\aplicacaomoderna\INovoGatewayPagamento.class
+gohorse\aplicacaolegada\ServicoPagamento.class
+designpattern\adapters\ModernPaymentAdapter.class
+gohorse\aplicacaolegada\ApiPagamentoLegado.class
+gohorse\Cliente.class
+designpattern\api\PaymentGateway.class
+designpattern\adapters\ModernPaymentProcessor.class
+gohorse\aplicacaomoderna\GatewayPagamentoModerno.class

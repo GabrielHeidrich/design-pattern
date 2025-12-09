@@ -1,0 +1,13 @@
+C:\Users\ADM\OneDrive\Área de Trabalho\design-patterns\design-patterns\adapter\src\main\java\designpattern\adapters\ModernPaymentAdapter.java
+C:\Users\ADM\OneDrive\Área de Trabalho\design-patterns\design-patterns\adapter\src\main\java\designpattern\adapters\ModernPaymentProcessor.java
+C:\Users\ADM\OneDrive\Área de Trabalho\design-patterns\design-patterns\adapter\src\main\java\designpattern\adapters\LegacyPaymentProcessor.java
+C:\Users\ADM\OneDrive\Área de Trabalho\design-patterns\design-patterns\adapter\src\main\java\designpattern\service\PaymentService.java
+C:\Users\ADM\OneDrive\Área de Trabalho\design-patterns\design-patterns\adapter\src\main\java\gohorse\aplicacaolegada\ServicoPagamento.java
+C:\Users\ADM\OneDrive\Área de Trabalho\design-patterns\design-patterns\adapter\src\main\java\designpattern\adapters\LegacyPaymentAdapter.java
+C:\Users\ADM\OneDrive\Área de Trabalho\design-patterns\design-patterns\adapter\src\main\java\gohorse\Cliente.java
+C:\Users\ADM\OneDrive\Área de Trabalho\design-patterns\design-patterns\adapter\src\main\java\gohorse\aplicacaomoderna\INovoGatewayPagamento.java
+C:\Users\ADM\OneDrive\Área de Trabalho\design-patterns\design-patterns\adapter\src\main\java\gohorse\aplicacaomoderna\GatewayPagamentoModerno.java
+C:\Users\ADM\OneDrive\Área de Trabalho\design-patterns\design-patterns\adapter\src\main\java\designpattern\AppAdapterDemo.java
+C:\Users\ADM\OneDrive\Área de Trabalho\design-patterns\design-patterns\adapter\src\main\java\designpattern\api\PaymentGateway.java
+C:\Users\ADM\OneDrive\Área de Trabalho\design-patterns\design-patterns\adapter\src\main\java\designpattern\model\PaymentRequest.java
+C:\Users\ADM\OneDrive\Área de Trabalho\design-patterns\design-patterns\adapter\src\main\java\gohorse\aplicacaolegada\ApiPagamentoLegado.java
